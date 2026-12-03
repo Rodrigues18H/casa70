@@ -1,0 +1,266 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+  padding: 30px;
+}
+
+.relatorio {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+h1,
+h2 {
+  text-align: center;
+  color: rgb(44, 62, 80);
+}
+
+.btn-print {
+  background: #3498db;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn-print:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.4);
+}
+.btn-print a {
+  color: #fff;
+  text-decoration: none;
+}
+.btn-back {
+  background: #95a5a6;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  margin-left: 10px;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn-back a {
+  color: #fff;
+  text-decoration: none;
+}
+.btn-back:hover {
+  background: #7f8c8d;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(149, 165, 166, 0.4);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e0e0e0;
+}
+
+table th,
+table td {
+  padding: 13px 15px;
+}
+
+table th {
+  background: linear-gradient(135deg, rgb(44, 62, 80) 0%, rgb(52, 73, 94) 100%);
+  color: #fff;
+  font-weight: 600;
+  text-align: left;
+  border-bottom: 2px solid rgb(26, 37, 47);
+}
+
+table td {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+table tbody tr:hover {
+  background-color: #f0f5f9;
+  transition: background-color 0.2s ease;
+}
+
+table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+form select,input[type="number"] {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.filtrar {
+  padding: 8px 15px;
+  background: #007bff;
+  margin-left: 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filtrar:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.4);
+}
+
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 20px;
+}
+
+.form-filtro {
+  margin: 20px 0;
+  padding: 15px;
+  background: #f5f5f5;
+  border-radius: 5px;
+}
+
+.form-linha {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.form-linha label {
+  font-weight: bold;
+  color: #333;
+}
+
+.form-linha select,
+.form-linha input[type="number"] {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.form-linha .filtrar {
+  padding: 8px 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.form-linha .filtrar:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.4);
+}
+
+@media (max-width: 992px) {
+  table th:nth-child(7),
+  table td:nth-child(7) {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+  .relatorio {
+    padding: 15px;
+  }
+  .form-linha {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .form-linha label {
+    margin-bottom: -5px;
+  }
+  .form-linha select,
+  .form-linha input[type="number"],
+  .form-linha .filtrar {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .btn-print,
+  .btn-back {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    text-align: center;
+    justify-content: center;
+  }
+  .btn-back {
+    margin-left: 0;
+  }
+  table th,
+  table td {
+    padding: 8px 6px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 8px;
+  }
+  .relatorio {
+    padding: 8px;
+  }
+  h1 {
+    font-size: 18px;
+  }
+  h2 {
+    font-size: 14px;
+  }
+  table th:nth-child(4),
+  table td:nth-child(4) {
+    display: none;
+  }
+  table th,
+  table td {
+    padding: 5px 3px;
+    font-size: 10px;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 1cm;
+  }
+  .btn-print {
+    display: none;
+  }
+
+  form {
+    display: none;
+  }
+
+  .btn-back {
+    display: none;
+  }
+  body {
+    background: #fff;
+  }
+}

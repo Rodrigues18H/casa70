@@ -1,0 +1,55 @@
+.acoes button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.acoes .btn-excluir{
+  background-color: #e74c3c;
+}
+.acoes  .btn-excluir:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(231, 76, 60, 0.4);
+}
+.acoes .btn-editar{
+  background-color: #3498db;
+}
+.acoes .btn-editar:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.4);
+}
+
+#fecharEditar{
+  float: right;
+  cursor: pointer;
+  font-size: 24px;
+  font-weight: bold;
+  color: #999;
+  transition: color 0.3s;
+}
+
+#fecharEditar:hover{
+  color: #6c5ce7;
+}
+
+#fecharExcluir{
+  float: right;
+  cursor: pointer;
+  font-size: 24px;
+  font-weight: bold;
+  color: #999;
+  transition: color 0.3s;
+}
+
+#fecharExcluir:hover{
+  color: #6c5ce7;
+}
