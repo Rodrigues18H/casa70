@@ -221,6 +221,27 @@ http://localhost/casa70/site/home.php
 
 ---
 
+## Acesso ao Sistema para Testes
+
+Para facilitar a avaliação e a demonstração do projecto, a base de dados disponibilizada contém dados fictícios, inseridos exclusivamente para testes. Nenhum dos registos deve ser considerado informação real de clientes ou funcionários.
+
+### Como aceder ao sistema
+
+1. Abra o site público da Casa 70.
+2. Desça até ao rodapé da página.
+3. Clique no **ícone de engrenagem (⚙)** para aceder à área de administração.
+4. Na página de login, utilize as seguintes credenciais:
+
+| Campo | Credencial |
+|---|---|
+| E-mail | `boss@gmail.com` |
+| Palavra-passe | `adm1234` |
+| Código de recuperação | `E11899B5` |
+
+Estas credenciais destinam-se exclusivamente à demonstração e aos testes do sistema.
+
+---
+
 ## 🔐 Segurança
 
 O projeto implementa mecanismos básicos de segurança, incluindo:
